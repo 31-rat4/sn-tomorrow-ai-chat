@@ -1,0 +1,6 @@
+{
+  "scope": "x_tmr_chat",
+  "scopeId": "1a45a1ac04fc4f86b2711e15774ca84e",
+  "name": "tmr_chat",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
